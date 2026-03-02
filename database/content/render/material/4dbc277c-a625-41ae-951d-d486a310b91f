@@ -1,0 +1,1 @@
+{"Shader":"basic.shader","RenderPass":"opaque.renderpass","ShaderPipeline":"basic.shaderpipeline","Textures":[],"PrepassMaterial":"","IsLit":false,"ReceivesShadows":false,"CastsShadows":false}
